@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Таблицы A-TECH</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            margin: 20px;
+            width: 400px;
+        }
+        
+        td {
+            border: 2px solid black;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .table1 { background: #ffe6e6; }
+        .table2 { background: #e6ffe6; }
+        .table3 { background: #e6e6ff; }
+        .table4 { background: #ffffe6; }
+    </style>
+</head>
+<body>
+    <h2>Таблицы A-TECH</h2>
+
+    <!-- Таблица 1 -->
+    <h3>Отделы компании</h3>
+    <table class="table1">
+        <tr>
+            <td colspan="3">A_TECH Petroleum.Ltd </td>
+        </tr>
+        <tr>
+            <td rowspan="2">Бурение</td>
+            <td>Суша</td>
+            <td>Море</td>
+        </tr>
+        <tr>
+            <td>флот Буровых установок разного предназначения</td>
+            <td>Плавучие морские платформы разного предназначения</td>
+        </tr>
+    </table>
+
+    <!-- Таблица 2 -->
+    <h3>Специалисты</h3>
+    <table class="table2">
+        <tr>
+            <td rowspan="3">Буровой и обслуживающий персонал</td>
+            <td colspan="2">Опыт работы</td>
+        </tr>
+        <tr>
+            <td>Старшие</td>
+            <td rowspan="2">5+ лет</td>
+        </tr>
+        <tr>
+            <td>Младшие</td>
+        </tr>
+    </table>
+
+    <!-- Таблица 3 -->
+    <h3>Графики</h3>
+    <table class="table3">
+        <tr>
+            <td>Утро</td>
+            <td rowspan="2">24часа</td>
+            <td>24часа</td>
+        </tr>
+        <tr>
+            <td rowspan="2">День</td>
+            <td>24часа</td>
+        </tr>
+        <tr>
+            <td>24часа</td>
+            <td>24часа</td>
+        </tr>
+    </table>
+
+    <!-- Таблица 4 -->
+    <h3>Услуги и цены</h3>
+    <table class="table4">
+        <tr>
+            <td rowspan="2">Суша</td>
+            <td colspan="2">Бурение</td>
+            <td rowspan="3">+ доп затраты</td>
+        </tr>
+        <tr>
+            <td>цены от</td>
+            <td rowspan="2">10 000 000₽</td>
+        </tr>
+        <tr>
+            <td>Водораздел</td>
+        </tr>
+    </table>
+</body>
+</html>

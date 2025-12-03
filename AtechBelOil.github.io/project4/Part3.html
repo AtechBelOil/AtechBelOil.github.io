@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Галерея изображений</title>
+    
+    <style>
+        .gallery {
+            width: 380px;
+            height: 360px;
+            margin: 20px auto;
+            border: 2px solid #6699CC;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .gallery img {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+        
+        .gallery img.active {
+            opacity: 1;
+        }
+        
+        .loading {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+<body>
+    <h1>Галерея изображений</h1>
+    <p>Плавная смена изображений</p>
+    
+    <div class="gallery" id="gallery">
+        <img src="photos/01.jpg" alt="Изображение 1" class="active">
+        <img src="photos/02.jpg" alt="Изображение 2">
+        <img src="photos/03.jpg" alt="Изображение 3">
+        <img src="photos/04.jpg" alt="Изображение 4">
+        <div class="loading">драсте</div>
+    </div>
+    <p>Время смены: 2 секунды</p>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var images = document.querySelectorAll('#gallery img');
+            var currentIndex = 0;
+            
+            function changeImage() {
+                // Скрываем все изображения
+                images.forEach(function(img) {
+                    img.classList.remove('active');
+                });
+                
+                // Показываем следующее
+                currentIndex = (currentIndex + 1) % images.length;
+                images[currentIndex].classList.add('active');
+            }
+            
+            // Запускаем смену изображений
+            setInterval(changeImage, 2000);
+        });
+    </script>
+</body>
+</html>
+ 
+    

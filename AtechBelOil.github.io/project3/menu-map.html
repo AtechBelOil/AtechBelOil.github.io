@@ -1,0 +1,57 @@
+!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Карта-меню - Высоцкий</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            text-align: center;
+            background-image: url('images/background.jpg');
+            background-size: cover;
+        }
+        .map-container {
+            margin: 20px auto;
+        }
+        .info {
+            background: #f0f0f0;
+            padding: 15px;
+            margin: 20px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <h1>Карта-меню сайта о Высоцком</h1>
+    
+    <div class="map-container">
+        <img src="images/menu-map.jpg" alt="Меню" usemap="#menumap" width="600">
+        
+        <map name="menumap">
+            <!-- Прямоугольная область -->
+            <area shape="rect" coords="30,30,170,100" href="lab3.html" alt="Биография">
+            
+            <!-- Круглая область -->
+            <area shape="circle" coords="250,65,40" href="lab3.html" alt="Фильмография">
+            
+            <!-- Треугольная область -->
+            <area shape="poly" coords="350,100,400,30,450,100" href="discography.html" alt="Дискография">
+            
+            <!-- Прямоугольная область -->
+            <area shape="rect" coords="480,50,570,80" href="songs.html" alt="Тексты песен">
+        </map>
+        
+        <p><em>Кликайте на разные области изображения</em></p>
+    </div>
+    
+    <div class="info">
+        <h3>Типы областей карты изображений:</h3>
+        <p><strong>rect</strong> - прямоугольник: левый_верх_X, левый_верх_Y, правый_низ_X, правый_низ_Y</p>
+        <p><strong>circle</strong> - круг: центр_X, центр_Y, радиус</p>
+        <p><strong>poly</strong> - многоугольник: x1,y1,x2,y2,x3,y3...</p>
+    </div>
+    
+    <a href="lab3.html">← На главную</a>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №2 - Ссылки и навигация</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        nav {
+            background-color: #f4f4f4;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 15px;
+        }
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .back-to-top {
+            display: block;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Творчество Владимира Высоцкого</h1>
+        
+        <!-- Навигационное меню -->
+        <nav>
+            <ul>
+                <li><a href="#biography">Биография</a></li>
+                <li><a href="#filmography">Фильмография</a></li>
+                <li><a href="discography.html">Дискография</a></li>
+                <li><a href="songs.html">тексты песен</a></li>
+                <li><a href="vizitka.html" target="_blank">Визитка сайта</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Раздел с якорем -->
+        <section id="biography">
+            <h2>Биография</h2>
+            <p>Владимир Семёнович Высоцкий (1938-1980) — советский поэт, актёр и автор-исполнитель песен, автор прозаических произведений. Лауреат Государственной премии СССР (1987, посмертно).</p>
+            <p>Родился 25 января 1938 года в Москве. Окончил Школу-студию МХАТ в 1960 году. С 1964 года работал в Театре на Таганке, где сыграл более 20 ролей.</p>
+            <p>Автор около 600 песен и стихов, написал несколько сценариев и прозаических произведений. Скончался 25 июля 1980 года в Москве.</p>
+            <a href="#" class="back-to-top">↑ Наверх</a>
+        </section>
+
+        <!-- Раздел с якорем -->
+        <section id="filmography">
+            <h2>Фильмография</h2>
+            <p>Владимир Высоцкий снялся более чем в 25 фильмах. Наиболее известные работы:</p>
+            <ul>
+                <li><strong>Вертикаль</strong> (1967) — роль радиста</li>
+                <li><strong>Место встречи изменить нельзя</strong> (1979) — роль Глеба Жеглова</li>
+                <li><strong>Маленькие трагедии</strong> (1979) — роль Дон Гуана</li>
+                <li><strong>Интервенция</strong> (1968) — роль Бродского</li>
+            </ul>
+            <a href="#" class="back-to-top">↑ Наверх</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Сайт о творчестве В. Высоцкого. Все права защищены.</p>
+    </footer>
+</body>
+</html>

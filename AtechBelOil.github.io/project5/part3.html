@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой сайт - Вариант 8</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: grid;
+            grid-template-areas: 
+                "logo header"
+                "nav nav"
+                "content content"
+                "links links";
+            grid-template-rows: auto auto 1fr auto;
+            grid-template-columns: 200px auto;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        .logo {
+            grid-area: logo;
+            background-color: #000000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        .logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .header {
+            grid-area: header;
+            background-color: #2c3e50;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            text-align: center;
+        }
+
+        .nav {
+            grid-area: nav;
+            background-color: #34495e;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            border-bottom: 2px solid #3498db;
+        }
+
+        .nav a {
+            color: #ecf0f1;
+            text-decoration: none;
+            padding: 12px 25px;
+            background-color: #2c3e50;
+            border-radius: 5px;
+            text-align: center;
+            transition: background-color 0.3s;
+            min-width: 120px;
+        }
+
+        .nav a:hover {
+            background-color: #3498db;
+        }
+
+        .content {
+            grid-area: content;
+            background-color: #ecf0f1;
+            padding: 30px;
+            overflow-y: auto;
+        }
+
+        .content h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        .content p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            text-align: justify;
+            color: #2c3e50;
+        }
+
+        .links-section {
+            grid-area: links;
+            background-color: #34495e;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            border-top: 2px solid #3498db;
+        }
+
+        .link-item {
+            color: #ecf0f1;
+            text-decoration: none;
+            padding: 10px 20px;
+            background-color: #2c3e50;
+            border-radius: 4px;
+            text-align: center;
+            transition: background-color 0.3s;
+            min-width: 100px;
+        }
+
+        .link-item:hover {
+            background-color: #3498db;
+        }
+
+        .dots {
+            color: #ecf0f1;
+            padding: 10px 5px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo">
+              <img src="logo.jpg" alt="Логотип сайта">
+    </div>
+    
+    <div class="header">
+        <h1>A-TECH Petroleum.Ltd</h1>
+    </div>
+
+    <nav class="nav">
+        <a href="#lab1">Бурение на суше</a>
+        <a href="#lab2">Бурение на море</a>
+        <a href="#lab3">Сервисные услуги</a>
+        <a href="#lab4">Услуги аренды</a>
+        <a href="#lab5">Вакансии</a>
+    </nav>
+
+    <main class="content">
+        <h2>Сайт компании A-TECH Petroleum. Limited</h2>
+        <p>ведущий поставщик комплексных решений в области бурения нефтяных и газовых скважин, предоставления нефтесервисных услуг и аренды специализированного оборудования</p>
+        <p>Полный цикл работ по проектированию и бурению скважин любой сложности, включая горизонтальное и многозабойное бурение, с применением современных технологий и оборудования.</p>
+        <p>Широкий спектр услуг для повышения эффективности добычи: капитальный ремонт скважин, гидроразрыв пласта (ГРП), цементирование, геофизические исследования и мониторинг.</p>
+        <p> Предоставление в аренду высокотехнологичного бурового и вспомогательного оборудования: буровые долота, забойные двигатели, системы очистки буровых растворов, измерительные приборы.</p>
+        <p>Компания гарантирует высокое качество работ, соблюдение сроков и требований безопасности, а также гибкие условия сотрудничества. Опытная команда специалистов и современная техническая база позволяют успешно реализовывать проекты любой сложности в регионах России и за рубежом.</p>
+    </main>
+
+    <aside class="links-section">
+        <a href="#task1" class="link-item">Бурение</a>
+        <a href="#task2" class="link-item">Сервис</a>
+        <div class="dots">. . . . . . . . .</div>
+        <a href="#taskN" class="link-item">Прочее</a>
+    </aside>
+</body>
+</html>

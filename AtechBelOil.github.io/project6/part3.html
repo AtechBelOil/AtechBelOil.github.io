@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная работа 6 - Все части</title>
+    <style>
+               .list-with-images {
+            list-style: none;
+            padding: 0;
+        }
+        .list-with-images li {
+            background: url('train.png') no-repeat left center;
+            padding-left: 25px;
+            margin: 5px 0;
+        }
+
+              .dash-list {
+            list-style: none;
+            padding: 0;
+        }
+        .dash-list li::before {
+            content: "- ";
+        }
+
+              .horizontal-menu {
+            margin: 0;
+            padding: 0;
+            background: #2c3e50;
+        }
+        .horizontal-menu li {
+            display: inline;
+        }
+        .horizontal-menu a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: inline-block;
+        }
+        .horizontal-menu a:hover {
+            background: #34495e;
+        }
+
+              body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <ul class="horizontal-menu">
+        <li><a href="#part1">Списки поездов</a></li>
+        <li><a href="#part2">Сложный список</a></li>
+        <li><a href="#part3">Наше меню</a></li>
+    </ul>
+</nav>
+
+
+<section id="part1">
+    <h2> Три вида списков про поезда</h2>
+
+    <h3>1. Нумерованный список - Станции</h3>
+    <ol>
+        <li>Москва</li>
+        <li>Тверь</li>
+        <li>Вышний Волочек</li>
+        <li>Бологое</li>
+        <li>Санкт-Петербург</li>
+    </ol>
+
+    <h3>2. Список Городов</h3>
+    <ul class="list-with-images">
+        <li>Москва</li>
+        <li>Санкт-Петербург</li>
+        <li>Екатеринбург</li>
+        <li>Новосибирск</li>
+        <li>Казань</li>
+    </ul>
+
+    <h3>3. Список определений - Типы поездов</h3>
+    <dl>
+        <dt>Сапсан</dt>
+        <dd>Скоростной поезд Москва - СПб</dd>
+        
+        <dt>Ласточка</dt>
+        <dd>Электричка для пригорода</dd>
+        
+        <dt>Стриж</dt>
+        <dd>Поезд в Нижний Новгород</dd>
+        
+        <dt>Аллегро</dt>
+        <dd>Поезд в Хельсинки</dd>
+        
+        <dt>Красная стрела</dt>
+        <dd>Старый поезд Москва - СПб</dd>
+    </dl>
+</section>
+
+
+<section id="part2">
+    <h2> Список поездов</h2>
+
+    <ul class="dash-list">
+        <li>
+            Направления поездов
+            <ol>
+                <li>
+                    Север
+                    <dl>
+                        <dt>Полярный экспресс</dt>
+                        <dd>Едет в Мурманск</dd>
+                        <dt>Белые ночи</dt>
+                        <dd>Едет в Питер</dd>
+                    </dl>
+                </li>
+                <li>Юг</li>
+                <li>Восток</li>
+                <li>Запад</li>
+                <li>Центр</li>
+                <li>Пригород</li>
+            </ol>
+        </li>
+        <li>
+            Акции
+            <ol type="a">
+                <li>Скидки</li>
+                <li>Групповые билеты</li>
+                <li>Студентам</li>
+            </ol>
+        </li>
+    </ul>
+</section>
+
+
+<section id="part3">
+    <h2>Горизонтальное меню</h2>
+    
+   </section>
+
+</body>
+</html>

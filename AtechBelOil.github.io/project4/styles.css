@@ -1,0 +1,71 @@
+.center {
+    text-align: center;
+}
+
+.center h1 {
+    font-size: 24px;
+    color: #CC0000;
+}
+
+.center-text {
+    text-align: center;
+}
+
+/* Блоки с отступом как blockquote */
+.blockquote {
+    margin-left: 40px;
+    padding-left: 10px;
+    border-left: 3px solid #ccc;
+}
+
+/* Разработчики - точная копия оригинального стиля */
+.dev-item {
+    margin: 5px 0;
+}
+
+.blue {
+    color: #0000FF;
+}
+
+.super {
+    vertical-align: super;
+    font-size: smaller;
+}
+
+/* Заголовки */
+h2, h3, h4 {
+    color: #000000;
+}
+
+/* Преформатированный текст */
+.stats {
+    font-family: monospace;
+    background: #f5f5f5;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Подвал */
+.footer {
+    margin-top: 20px;
+}
+
+.footer i {
+    font-style: italic;
+}
+
+/* Стили для нижней части */
+hr {
+    border: none;
+    border-top: 1px solid #000;
+    margin: 20px 0;
+}
+
+strong {
+    font-weight: bold;
+}
+
+sub {
+    vertical-align: sub;
+    font-size: smaller;
+}

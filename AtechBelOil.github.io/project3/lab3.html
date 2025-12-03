@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Творчество Высоцкого - Лабораторная работа 3</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-image: url('images/background.jpg');
+            background-size: cover;
+        }
+        nav {
+            background: #e0e0e0;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #333;
+        }
+        section {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px solid #ddd;
+        }
+        img {
+            border: 1px solid #ccc;
+        }
+        .back-to-top {
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Творчество Владимира Высоцкого</h1>
+        
+        <nav>
+            <a href="#biography">Биография</a>
+            <a href="#filmography">Фильмография</a>
+            <a href="discography.html">Дискография</a>
+            <a href="songs.html">Тексты песен</a>
+            <a href="menu-map.html">Карта-меню</a>
+            <a href="vizitka.html" target="_blank">Визитка</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="biography">
+            <h2>Биография</h2>
+            
+            <!-- Обтекание слева -->
+            <img src="images/vysotsky1.jpg" alt="Высоцкий" width="150" style="float: left; margin: 0 15px 10px 0;">
+            <p>Владимир Семёнович Высоцкий (1938-1980) — советский поэт, актёр и автор-исполнитель песен.</p>
+            
+            <!-- Обтекание справа -->
+            <img src="images/vysotsky2.jpg" alt="Высоцкий на сцене" width="140" style="float: right; margin: 10px 0 10px 15px;">
+            <p>Родился 25 января 1938 года в Москве. Окончил Школу-студию МХАТ в 1960 году.</p>
+            
+            <div style="clear: both;"></div>
+            
+            <!-- Изображение по центру -->
+            <div style="text-align: center;">
+                <img src="images/vysotsky3.jpg" alt="Высоцкий в театре" width="200">
+            </div>
+            
+            <p>Автор около 600 песен и стихов. Скончался 25 июля 1980 года в Москве.</p>
+            
+            <div class="back-to-top">
+                <a href="#">Наверх ↑</a>
+            </div>
+        </section>
+
+        <section id="filmography">
+            <h2>Фильмография</h2>
+            
+            <!-- Изображение-ссылка -->
+            <div style="text-align: center;">
+                <a href="https://ru.wikipedia.org/wiki/Высоцкий_фильмография">
+                    <img src="images/cinema.jpg" alt="Фильмы" width="250">
+                </a>
+                <p><em>Кликните на изображение для подробной фильмографии</em></p>
+            </div>
+            
+            <p>Наиболее известные фильмы с Высоцким:</p>
+            <ul>
+                <li><strong>Вертикаль</strong> (1967)</li>
+                <li><strong>Место встречи изменить нельзя</strong> (1979)</li>
+                <li><strong>Маленькие трагедии</strong> (1979)</li>
+            </ul>
+            
+            <div class="back-to-top">
+                <a href="#">Наверх ↑</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Сайт о Высоцком</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>список</title>
+    <style>
+        /* Делаем точки как тире */
+        .dash-list {
+            list-style: none;
+            padding: 0;
+        }
+        .dash-list li::before {
+            content: "- ";
+        }
+    </style>
+</head>
+<body>
+
+<h2>Список поездов</h2>
+
+<ul class="dash-list">
+    <li>
+        Направления поездов
+        <ol>
+            <li>
+                Север
+                <dl>
+                    <dt>Полярный экспресс</dt>
+                    <dd>Едет в Мурманск</dd>
+                    <dt>Белые ночи</dt>
+                    <dd>Едет в Питер</dd>
+                </dl>
+            </li>
+            <li>Юг</li>
+            <li>Восток</li>
+            <li>Запад</li>
+            <li>Центр</li>
+            <li>Пригород</li>
+        </ol>
+    </li>
+    <li>
+        Акции
+        <ol type="a">
+            <li>Скидки</li>
+            <li>Групповые билеты</li>
+            <li>Студентам</li>
+        </ol>
+    </li>
+</ul>
+
+</body>
+</html>
